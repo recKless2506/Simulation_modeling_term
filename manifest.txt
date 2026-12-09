@@ -1,4 +1,7 @@
 .gitignore
+AnyLogic/README.md
+AnyLogic/RetryModel.java
+AnyLogic/Повторы_и_идемпотентность.alp
 README.md
 Графики/05_reliability.png
 Графики/05_reliability.svg

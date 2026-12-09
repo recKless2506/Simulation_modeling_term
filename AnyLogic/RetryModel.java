@@ -44,7 +44,7 @@ public class RetryModel {
         if(biz){business++;dur=serviceLo+(serviceHi-serviceLo)*u(a.id,a.j,5);if(outage()&&t<1200&&t+dur>=1200){dur=1200-t;code="INTERRUPT";}}
         busy++;work+=dur;long token=(long)a.id*100000+a.j;Job j=new Job(a.id,a.j,t,biz,code);jobs.put(token,j);event(t+dur,1,a.id,a.j,code);
     }}
-    void step(){if(cal.isEmpty()){status="Прогон завершён";return;}Ev e=cal.poll();Op o=ops.get(e.id);if(e.kind==3&&o.state!=0||e.kind==4&&(o.state!=0||!o.waiting||o.tries!=e.j)||e.kind==7&&(o.state!=0||o.tries+1!=e.j)){main.armClock();return;}t=e.t;
+    void step(){int processed=0;while(processed<256&&!cal.isEmpty()){Ev e=cal.poll();Op o=ops.get(e.id);if(e.kind==3&&o.state!=0||e.kind==4&&(o.state!=0||!o.waiting||o.tries!=e.j)||e.kind==7&&(o.state!=0||o.tries+1!=e.j))continue;t=e.t;
         switch(e.kind){case 1:{Job j=jobs.remove((long)e.id*100000+e.j);busy--;if(j.biz){boolean fail="INTERRUPT".equals(j.code)||down(t)||u(e.id,e.j,7)<pf();if(fail){if(idem()){Key k=keys.get(o.id);if(k!=null&&k.owner==e.id&&k.attempt==e.j&&!k.done)keys.remove(o.id);}reply(e.id,e.j,"TEMP");}else{o.effects++;if(idem())keys.put(o.id,new Key(o.id,e.id,e.j,true,t+ttl));reply(e.id,e.j,"OK");}}else reply(e.id,e.j,j.code);start();break;}
         case 2:if(o.state==0&&t<=o.due){if("OK".equals(e.code)){o.state=1;o.waiting=false;o.created=o.created;confirmed++;latency+=t-o.created;if(o.effects>1)duplicates++;}else if(e.j==o.tries&&o.waiting){if("CONFLICT".equals(e.code)){o.state=3;o.waiting=false;}else retry(e.id,e.j);}}else late++;break;
         case 3:if(o.state==0){o.state=2;o.waiting=false;unknown++;}break;
@@ -52,7 +52,7 @@ public class RetryModel {
         case 5:touchQ();q.addLast(new Job(e.id,e.j,t,false,""));qmax=Math.max(qmax,q.size());start();break;
         case 6:event(o.due,3,e.id,0,"");send(e.id,1);break;
         case 7:send(e.id,e.j);break;}
-        if(cal.isEmpty()){status="Прогон завершён · t="+String.format(java.util.Locale.US,"%.2f",t-origin)+" c";}main.armClock();}
+        processed++;}if(cal.isEmpty()){status="Прогон завершён · t="+String.format(java.util.Locale.US,"%.2f",t-origin)+" c";}main.armClock();}
     double nextEventTime(){return cal.isEmpty()?-1:cal.peek().t;}
     double pconf(){return ops.isEmpty()?0:(double)confirmed/ops.size();}
     double meanAttempts(){return ops.isEmpty()?0:(double)attempts/ops.size();}

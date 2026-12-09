@@ -4,7 +4,8 @@ import java.util.*;
 public class RetryModel {
     final Main main;
     int scenario=1, policy=4, run=0;
-    final double T=3600, deadline=10, tau=0.8, serviceLo=0.04, serviceHi=0.12, delayLo=0.02, delayHi=0.20, delta=0.005, ttl=30, backoff=0.2, backoffMax=2;
+    final double T;
+    final double deadline=10, tau=0.8, serviceLo=0.04, serviceHi=0.12, delayLo=0.02, delayHi=0.20, delta=0.005, ttl=30, backoff=0.2, backoffMax=2;
     int workers=4, maxAttempts=4;
     final ArrayList<Op> ops=new ArrayList<>();
     final PriorityQueue<Ev> cal=new PriorityQueue<>();
@@ -19,7 +20,7 @@ public class RetryModel {
     static final class Key { int fp,owner,attempt; boolean done; double expires; Key(int f,int o,int a,boolean d,double e){fp=f;owner=o;attempt=a;done=d;expires=e;} }
     static final class Ev implements Comparable<Ev> { double t; int kind,id,j; long seq; String code; Ev(double t,int k,int i,int j,long s,String c){this.t=t;kind=k;id=i;this.j=j;seq=s;code=c;} public int compareTo(Ev b){int x=Double.compare(t,b.t);if(x==0)x=Integer.compare(kind,b.kind);if(x==0)x=Long.compare(seq,b.seq);return x;} }
     static final class Job { int id,j; double start; boolean biz; String code; Job(int i,int a,double s,boolean b,String c){id=i;j=a;start=s;biz=b;code=c;} }
-    public RetryModel(Main m){main=m;}
+    public RetryModel(Main m){main=m;T=m.horizonSeconds;}
     long mix(long x){x+=0x9e3779b97f4a7c15L;x=(x^(x>>>30))*0xbf58476d1ce4e5b9L;x=(x^(x>>>27))*0x94d049bb133111ebL;return x^(x>>>31);}
     double u(int id,int j,int stream){long z=mix(20261209L+(long)run*0x100000001b3L);z=mix(z^((long)id+1)*0x9e3779b97f4a7c15L);z=mix(z^((long)j+1)*0xbf58476d1ce4e5b9L);z=mix(z^((long)stream+1)*0x94d049bb133111ebL);return ((z>>>11)+0.5)/9007199254740992.0;}
     void event(double at,int kind,int id,int j,String code){cal.add(new Ev(at,kind,id,j,serial++,code));}
@@ -56,5 +57,5 @@ public class RetryModel {
     double nextEventTime(){return cal.isEmpty()?-1:cal.peek().t;}
     double pconf(){return ops.isEmpty()?0:(double)confirmed/ops.size();}
     double meanAttempts(){return ops.isEmpty()?0:(double)attempts/ops.size();}
-    String summary(){double n=Math.max(1,ops.size());return String.format(java.util.Locale.US,"%s\nОпераций: %d    Подтверждено: %.3f    Повторов/операцию: %.3f\nБизнес-эффектов: %.3f/оп.    Кэш: %.3f/оп.    BUSY: %.3f/оп.\nСредняя очередь: %.3f    Максимум: %d    Загрузка: %.3f\nСредняя задержка подтверждения: %.3f c",status,ops.size(),pconf(),meanAttempts(),business/n,cached/n,busyAnswers/n,area/Math.max(1,t),qmax,work/(workers*Math.max(1,t)),confirmed==0?0:latency/confirmed);}
+    String summary(){double n=Math.max(1,ops.size());return String.format(java.util.Locale.US,"%s\nГоризонт поступления: %.0f с\nОпераций: %d    Подтверждено: %.3f    Повторов/операцию: %.3f\nБизнес-эффектов: %.3f/оп.    Кэш: %.3f/оп.    BUSY: %.3f/оп.\nСредняя очередь: %.3f    Максимум: %d    Загрузка: %.3f\nСредняя задержка подтверждения: %.3f c",status,T,ops.size(),pconf(),meanAttempts(),business/n,cached/n,busyAnswers/n,area/Math.max(1,t),qmax,work/(workers*Math.max(1,t)),confirmed==0?0:latency/confirmed);}
 }

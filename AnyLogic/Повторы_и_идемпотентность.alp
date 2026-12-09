@@ -120,8 +120,8 @@
 							<Y>0</Y>
 						</Label>
 						<PublicFlag>false</PublicFlag>
-						<PresentationFlag>true</PresentationFlag>
-						<ShowLabel>true</ShowLabel>
+						<PresentationFlag>false</PresentationFlag>
+						<ShowLabel>false</ShowLabel>
 						<HandleReceiveInConnections>false</HandleReceiveInConnections>
 						<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
 						<AgentLinkBidirectional>true</AgentLinkBidirectional>
@@ -150,432 +150,435 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<LevelVisibility>DIM_NON_CURRENT</LevelVisibility>
-						<Text>
-							<Id>1796828817730</Id>
-							<Name>title</Name>
-							<X>40</X>
-							<Y>20</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-12490271</Color>
-							<Text>Повторные попытки и идемпотентность</Text>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>24</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</Text>
-						<Text>
-							<Id>1796828817731</Id>
-							<Name>subtitle</Name>
-							<X>40</X>
-							<Y>58</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-16777216</Color>
-							<Text>Очередь запросов • тайм-ауты • TTL ключей • 4 серверных обработчика</Text>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>14</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</Text>
-						<Text>
-							<Id>1796828817732</Id>
-							<Name>scenario</Name>
-							<X>40</X>
-							<Y>110</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-16777216</Color>
-							<Text>Сценарии: 0 Норма | 1 Потери | 2 Потеря ответа | 3 Перерыв | 4 Высокая нагрузка</Text>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>14</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</Text>
-						<Text>
-							<Id>1796828817733</Id>
-							<Name>policy</Name>
-							<X>40</X>
-							<Y>145</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-16777216</Color>
-							<Text>Политики: 0 без повторов | 1 фиксированные | 2 jitter | 3 фикс. + ключ | 4 jitter + ключ</Text>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>14</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</Text>
-						<DynamicText>
-							<Id>1796828817734</Id>
-							<Name>metrics</Name>
-							<X>40</X>
-							<Y>205</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-16777216</Color>
-							<TextCode>core.summary()</TextCode>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>16</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</DynamicText>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796828817735</Id>
-							<Name>runButton</Name>
-							<X>40</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+						<Presentation>
+							<Text>
+								<Id>1796828817730</Id>
+								<Name>title</Name>
+								<X>40</X>
+								<Y>20</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>runModel();</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Запустить / обновить</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796828817736</Id>
-							<Name>scenarioLoss</Name>
-							<X>180</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-12490271</Color>
+								<Text>Повторные попытки и идемпотентность</Text>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>24</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+							<Text>
+								<Id>1796828817731</Id>
+								<Name>subtitle</Name>
+								<X>40</X>
+								<Y>58</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setScenario(1);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Потери (1)</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796828817737</Id>
-							<Name>scenarioLoad</Name>
-							<X>320</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-16777216</Color>
+								<Text>Очередь запросов • тайм-ауты • TTL ключей • 4 серверных обработчика</Text>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>14</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+							<Text>
+								<Id>1796828817732</Id>
+								<Name>scenarioLabel</Name>
+								<X>40</X>
+								<Y>110</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setScenario(4);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Нагрузка (4)</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134089</Id>
-							<Name>scenarioNormal</Name>
-							<X>40</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-16777216</Color>
+								<Text>Сценарии: 0 Норма | 1 Потери | 2 Потеря ответа | 3 Перерыв | 4 Высокая нагрузка</Text>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>14</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+							<Text>
+								<Id>1796828817733</Id>
+								<Name>policyLabel</Name>
+								<X>40</X>
+								<Y>145</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setScenario(0);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Норма (0)</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134090</Id>
-							<Name>scenarioAck</Name>
-							<X>460</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-16777216</Color>
+								<Text>Политики: 0 без повторов | 1 фиксированные | 2 jitter | 3 фикс. + ключ | 4 jitter + ключ</Text>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>14</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+							<Text>
+								<Id>1796828817734</Id>
+								<Name>metrics</Name>
+								<X>40</X>
+								<Y>205</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setScenario(2);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Потеря ответа (2)</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134091</Id>
-							<Name>scenarioOutage</Name>
-							<X>600</X>
-							<Y>270</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-16777216</Color>
+								<Text>Результаты текущего прогона</Text>
+								<TextCode>core.summary()</TextCode>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>16</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setScenario(3);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Перерыв (3)</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134092</Id>
-							<Name>policy0</Name>
-							<X>40</X>
-							<Y>330</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Id>1796828817735</Id>
+								<Name>runButton</Name>
+								<X>40</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>runModel();</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Запустить / обновить</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setPolicy(0);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Без повторов</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134093</Id>
-							<Name>policy1</Name>
-							<X>180</X>
-							<Y>330</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Id>1796828817736</Id>
+								<Name>scenarioLoss</Name>
+								<X>180</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setScenario(1);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Потери (1)</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setPolicy(1);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Фиксированные</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134094</Id>
-							<Name>policy2</Name>
-							<X>320</X>
-							<Y>330</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Id>1796828817737</Id>
+								<Name>scenarioLoad</Name>
+								<X>320</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setScenario(4);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Нагрузка (4)</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setPolicy(2);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Jitter</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134095</Id>
-							<Name>policy3</Name>
-							<X>460</X>
-							<Y>330</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Id>1796829134089</Id>
+								<Name>scenarioNormal</Name>
+								<X>40</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setScenario(0);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Норма (0)</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setPolicy(3);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Фикс. + ключ</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Control Type="Button">
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Id>1796829134096</Id>
-							<Name>policy4</Name>
-							<X>600</X>
-							<Y>330</Y>
-							<Label>
-								<X>0</X>
-								<Y>-10</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<BasicProperties Width="120" Height="28">
+								<Id>1796829134090</Id>
+								<Name>scenarioAck</Name>
+								<X>460</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setScenario(2);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Потеря ответа (2)</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
 								<EmbeddedIcon>false</EmbeddedIcon>
-								<TextColor>-16777216</TextColor>
-								<Enabled>true</Enabled>
-								<ActionCode>setPolicy(4);</ActionCode>
-							</BasicProperties>
-							<ExtendedProperties>
-								<Font Name="Dialog" Size="12" Style="1" />
-								<LabelText>Jitter + ключ</LabelText>
-							</ExtendedProperties>
-						</Control>
-						<Text>
-							<Id>1796828926860</Id>
-							<Name>horizonReadout</Name>
-							<X>40</X>
-							<Y>370</Y>
-							<Label>
-								<X>10</X>
-								<Y>0</Y>
-							</Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Z>0</Z>
-							<Rotation>0.0</Rotation>
-							<Color>-16777216</Color>
-							<Text>Горизонт поступления операций: 60 с (поменяйте horizonSeconds в Main для 300 или 3600 с)</Text>
-							<TextCode>"Горизонт поступления операций: " + (int)horizonSeconds + " с"</TextCode>
-							<Font>
-								<Name>SansSerif</Name>
-								<Size>14</Size>
-								<Style>0</Style>
-							</Font>
-							<Alignment>LEFT</Alignment>
-						</Text>
+								<Id>1796829134091</Id>
+								<Name>scenarioOutage</Name>
+								<X>600</X>
+								<Y>270</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setScenario(3);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Перерыв (3)</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Id>1796829134092</Id>
+								<Name>policy0</Name>
+								<X>40</X>
+								<Y>330</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setPolicy(0);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Без повторов</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Id>1796829134093</Id>
+								<Name>policy1</Name>
+								<X>180</X>
+								<Y>330</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setPolicy(1);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Фиксированные</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Id>1796829134094</Id>
+								<Name>policy2</Name>
+								<X>320</X>
+								<Y>330</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setPolicy(2);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Jitter</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Id>1796829134095</Id>
+								<Name>policy3</Name>
+								<X>460</X>
+								<Y>330</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setPolicy(3);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Фикс. + ключ</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Control Type="Button">
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Id>1796829134096</Id>
+								<Name>policy4</Name>
+								<X>600</X>
+								<Y>330</Y>
+								<Label>
+									<X>0</X>
+									<Y>-10</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<BasicProperties Width="120" Height="28">
+									<EmbeddedIcon>false</EmbeddedIcon>
+									<TextColor>-16777216</TextColor>
+									<Enabled>true</Enabled>
+									<ActionCode>setPolicy(4);</ActionCode>
+								</BasicProperties>
+								<ExtendedProperties>
+									<Font Name="Dialog" Size="12" Style="1" />
+									<LabelText>Jitter + ключ</LabelText>
+								</ExtendedProperties>
+							</Control>
+							<Text>
+								<Id>1796828926860</Id>
+								<Name>horizonReadout</Name>
+								<X>40</X>
+								<Y>370</Y>
+								<Label>
+									<X>10</X>
+									<Y>0</Y>
+								</Label>
+								<PublicFlag>true</PublicFlag>
+								<PresentationFlag>true</PresentationFlag>
+								<ShowLabel>false</ShowLabel>
+								<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+								<EmbeddedIcon>false</EmbeddedIcon>
+								<Z>0</Z>
+								<Rotation>0.0</Rotation>
+								<Color>-16777216</Color>
+								<Text>Горизонт поступления операций: 60 с (поменяйте horizonSeconds в Main для 300 или 3600 с)</Text>
+								<TextCode>"Горизонт поступления операций: " + (int)horizonSeconds + " с"</TextCode>
+								<Font>
+									<Name>SansSerif</Name>
+									<Size>14</Size>
+									<Style>0</Style>
+								</Font>
+								<Alignment>LEFT</Alignment>
+							</Text>
+						</Presentation>
 					</Level>
 				</Presentation>
 				<Events>
@@ -636,7 +639,7 @@
 							</InitialValue>
 						</Properties>
 					</Variable>
-				<Variable Class="PlainVariable">
+					<Variable Class="PlainVariable">
 						<Id>1796828817719</Id>
 						<Name>core</Name>
 						<X>0</X>
@@ -693,7 +696,7 @@
 							</InitialValue>
 						</Properties>
 					</Variable>
-					</Variables>
+				</Variables>
 				<Functions>
 					<Function AccessType="default" StaticFunction="false">
 						<ReturnModificator>VOID</ReturnModificator>

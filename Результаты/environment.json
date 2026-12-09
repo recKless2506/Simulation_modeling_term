@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "model_sha256": "42a71d7e6161b59a1ba6a24857a6cbb7ed97a079de103183b80354213f6af703",
+  "seed": 20261209,
+  "full_runs": 5900,
+  "deterministic_checks": 15,
+  "smoke_runs": 118
+}

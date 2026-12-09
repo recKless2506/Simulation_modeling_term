@@ -1,0 +1,2 @@
+N,Pconf,Pdup,Nextra,Pzero,Punknown,A,latency_mean,latency_p95,business_per_op,cached_per_op,busy_per_op,Qmean,Qmax,utilization,Qmean_T,utilization_T,client_unknown,rejected,expired,late,Tobs
+36139,0.999972329063,0,0,0,2.76709372146e-05,1.19264506489,0.474843775194,1.32202128552,1.02246880102,0.113146462271,0,0.00204090323874,4,0.207030402368,0.00204107631081,0.207033271778,2.76709372146e-05,0,0,0,3600.30528613
